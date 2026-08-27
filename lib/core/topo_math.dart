@@ -55,7 +55,8 @@ class TopoMath {
     if (station < 0) return '-${stationToKmPlus(-station, decimals: decimals)}';
     final km = station ~/ 1000;
     final m = station - km * 1000;
-    return '$km+${m.toStringAsFixed(decimals).padLeft(4 + decimals, '0')}';
+    final meters = m.toStringAsFixed(decimals).padLeft(4 + decimals, '0').replaceAll('.', ',');
+    return '$km+$meters';
   }
 
   static DirectResult forward(Point2D start, double distance, double azimuthDeg) {

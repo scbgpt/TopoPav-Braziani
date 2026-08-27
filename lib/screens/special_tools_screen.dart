@@ -6,6 +6,7 @@ import 'layers_screen.dart';
 import 'slope_stake_screen.dart';
 import 'polygon_area_screen.dart';
 import 'mass_haul_screen.dart';
+import '../project/projects_screen.dart';
 
 class SpecialToolsScreen extends StatelessWidget {
   const SpecialToolsScreen({super.key});
@@ -13,6 +14,7 @@ class SpecialToolsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tools = [
+      ('Projetos, locação e Nota de Serviço', 'Eixo horizontal/vertical, camadas, E/N/Z e Nota de Serviço em PDF.', Icons.assignment, const ProjectsScreen()),
       ('Estaca + offset em eixo reto', 'Gera E/N a partir de dois pontos do eixo.', Icons.straighten, const StationOffsetScreen()),
       ('Seção: área de corte e aterro', 'Separa automaticamente corte e aterro inclusive onde há cruzamento.', Icons.landscape, const CrossSectionScreen()),
       ('Ajuste de poligonal — Bowditch', 'Compensa fechamento linear proporcionalmente aos comprimentos.', Icons.polyline, const BowditchScreen()),

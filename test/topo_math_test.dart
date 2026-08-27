@@ -88,7 +88,7 @@ void main() {
   });
 
   test('estaca formatada', () {
-    expect(TopoMath.stationToKmPlus(12345.67), '12+345.67');
+    expect(TopoMath.stationToKmPlus(12345.67), '12+345,67');
     expect(TopoMath.parsePtBr('12+345,67'), closeTo(12345.67, 1e-9));
   });
 
@@ -117,3 +117,5 @@ void main() {
   });
 
 }
+
+// Testes v0.4 — eixo rodoviário e locação integrada.

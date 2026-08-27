@@ -59,3 +59,18 @@ Depois repita `flutter pub get`, `flutter test` e `flutter build apk --release`.
 ## Segurança técnica
 
 TopoPav é ferramenta de cálculo. Antes de locar ou liberar serviço, confira datum/projeção, unidade, orientação do eixo, convenção de offset, revisão do projeto, tolerâncias contratuais e pontos de controle. Resultados críticos devem ser conferidos pelo responsável técnico.
+
+## Novidade v0.4 — Projetos e Nota de Serviço
+A versão 0.4 adiciona banco local de projetos rodoviários, eixo sequencial (T/C/S), perfil vertical (G/V), superelevação por estaca, camadas, locação E/N/Z e geração de Nota de Serviço em PDF.
+
+### Sintaxe do eixo horizontal
+- `T;L` — tangente.
+- `C;L;R;D/E` — curva circular.
+- `S;L;Rinicial;Rfinal;D/E` — clotoide. Use `0` no raio correspondente à tangente/infinito.
+
+### Sintaxe do perfil vertical
+- `G;L;greide%` — rampa.
+- `V;L;g1%;g2%` — curva vertical parabólica.
+
+### Nota de Serviço
+Uma linha por ponto: `Ponto;Estaca;Offset;Camada;Observação`. O app calcula E/N/Z e gera PDF compartilhável.

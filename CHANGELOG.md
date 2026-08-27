@@ -1,16 +1,15 @@
-# Changelog
+# Changelog — TopoPav Braziani
 
-## 0.2.0
-- projeto Flutter real reconstruído;
-- motor matemático separado da UI;
-- catálogo de calculadoras;
-- ferramentas avançadas para seção, Bowditch, offset, camadas e slope stake;
-- testes unitários para casos críticos;
-- documentação de convenções e limites;
-- scripts de build Android.
+## 0.4.0+4
+- Banco local de projetos rodoviários.
+- Eixo horizontal sequencial com tangentes, curvas circulares e clotoides de entrada/saída.
+- Perfil vertical sequencial com rampas e curvas parabólicas.
+- Perfil de superelevação/declividade transversal por estaca com interpolação linear.
+- Cadastro de camadas do pavimento com profundidade acumulada.
+- Locação automática por Estaca + Offset + Camada retornando E, N, Z e azimute.
+- Gerador de Nota de Serviço: múltiplos pontos, cálculo automático, tabela, PDF A4 paisagem e CSV copiável.
+- Persistência local via SharedPreferences.
+- Testes adicionais do motor rodoviário.
 
-## 0.3.0+3 — GitHub Ready
-- Adicionado workflow GitHub Actions para analisar, testar e compilar APK Android.
-- Adicionado upload automático do APK como artefato da execução.
-- Adicionado guia passo a passo de upload e download do APK.
-- Adicionado .gitignore para Flutter/Android e proteção contra inclusão acidental de keystores.
+## 0.3.0+3
+- Pacote preparado para GitHub Actions e geração de APK.

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../core/calculator_catalog.dart';
 import 'calculator_screen.dart';
 import 'special_tools_screen.dart';
+import '../project/projects_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -58,9 +59,15 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 16),
             FilledButton.icon(
+              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ProjectsScreen())),
+              icon: const Icon(Icons.assignment),
+              label: const Text('PROJETOS • LOCAÇÃO • NOTA DE SERVIÇO'),
+            ),
+            const SizedBox(height: 10),
+            FilledButton.tonalIcon(
               onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SpecialToolsScreen())),
-              icon: const Icon(Icons.route),
-              label: const Text('FERRAMENTAS AVANÇADAS DE OBRA'),
+              icon: const Icon(Icons.engineering),
+              label: const Text('OUTRAS FERRAMENTAS DE OBRA'),
             ),
             const SizedBox(height: 18),
             for (final entry in categories.entries) ...[
@@ -80,7 +87,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
             ],
             const SizedBox(height: 24),
-            const Text('TopoPav v0.2 • cálculos são apoio técnico e não substituem projeto, especificação, norma aplicável ou conferência do responsável técnico.', textAlign: TextAlign.center),
+            const Text('TopoPav v0.4 • cálculos são apoio técnico e não substituem projeto, especificação, norma aplicável ou conferência do responsável técnico.', textAlign: TextAlign.center),
             const SizedBox(height: 24),
           ],
         ),
